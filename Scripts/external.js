@@ -1,2 +1,5 @@
 // Scripts file
 
+function conclusionCert{
+	
+}

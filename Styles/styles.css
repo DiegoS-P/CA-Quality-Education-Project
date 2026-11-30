@@ -1,5 +1,10 @@
 /*CSS Stylesheet*/
 
+body{
+	color: #222226;
+	background-color: #faf6ee;
+}
+
 .row-nav{
 	color: #222226;
 	background-color: #c5192d;
@@ -7,31 +12,45 @@
 
 .author-card{
 	max-width: 350px;
-}
-.main{
-	padding: 10px;
-	color: #222226;
-	background-color: #faf6ee;
+	background-color: inherit
 }
 
-.card{
-	background-color: inherit;
-	color: #222226;
-	border-radius:12px;
-	border: 2px solid #ddd
-}
-
-.card-img-top{
-	border-radius: 8px;
-}
-.content-img{
-	padding: 5px;
-	width: 95%; 
+.flow-img{
+	border: 4px solid black;
+	padding: 3px;
+	width: 18rem;
 	height: auto;
+	
 }
 
 .col-header{
 	text-align: center;
+}
+
+.main-content-heading{
+	h3{
+		color: #F3F6F4;
+		background-color: #c5192d;
+		text-align: center;
+	}
+	img{
+		width: 10rem; 
+		height: auto;
+	}
+}
+
+.info-btn{
+	background-color: #c5192d;
+	color: #F3F6F4;
+	padding: 10px 20px;
+	text-align: center;
+	border-radius: 5px;
+	text-decoration: none;
+	display: inline-block;
+}
+.card{
+	background-color: inherit;
+	color: #222226;
 }
 
 .footer{
