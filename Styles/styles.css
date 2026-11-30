@@ -1,5 +1,6 @@
 /*CSS Stylesheet*/
 
+
 body{
 	color: #222226;
 	background-color: #faf6ee;
@@ -10,17 +11,11 @@ body{
 	background-color: #c5192d;
 }
 
-.author-card{
-	max-width: 350px;
-	background-color: inherit
-}
-
 .flow-img{
 	border: 4px solid black;
 	padding: 3px;
 	width: 18rem;
 	height: auto;
-	
 }
 
 .col-header{
@@ -48,6 +43,7 @@ body{
 	text-decoration: none;
 	display: inline-block;
 }
+
 .card{
 	background-color: inherit;
 	color: #222226;
