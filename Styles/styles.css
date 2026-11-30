@@ -34,7 +34,7 @@ body{
 	}
 }
 
-.info-btn{
+.info-btn, .cert-button{
 	background-color: #c5192d;
 	color: #F3F6F4;
 	padding: 10px 20px;
