@@ -43,12 +43,12 @@
 
 /*image css*/
 .ewb .card-img-square {
-    display: block;
+	display: block;
     width: 100%;
-    max-width: 250px;          
-    aspect-ratio: 1 / 1;       
-    object-fit: cover;         
-    margin: 24px auto 0;       
+    max-width: 200px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    margin: 0 auto;
     border-radius: 12px;
     border: 3px solid var(--ewb-red);
     transition: transform 0.4s;
@@ -66,4 +66,20 @@
 /* background color*/
 .ewb{
 	background-color:#faf6ee;
+}
+.ewb .card-split {
+    display: flex;             
+    align-items: center;       
+    gap: 24px;                 
+}
+
+/* Left side: fixed width for the image and caption */
+.ewb .card-split-img {
+    flex: 0 0 200px;           
+    text-align: center;
+}
+
+
+.ewb .card-split-text {
+    flex: 1;
 }
