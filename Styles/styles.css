@@ -83,3 +83,134 @@
 .ewb .card-split-text {
     flex: 1;
 }
+/* ---------- Quiz ---------- */
+/* Each question is a white box with a red line on the left */
+.ewb .quiz-question {
+    background-color: #ffffff;
+    border-left: 5px solid #c5192d;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.ewb .quiz-question legend {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+	
+}
+
+/* Each answer is a clickable row */
+.ewb .quiz-question label {
+    display: block;
+    padding: 8px 12px;
+    margin-bottom: 6px;
+    border: 1px solid #e5e5e5;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+	
+}
+
+.ewb .quiz-question label:hover {
+    background-color: #faf6ee;
+    border-color: #c5192d;
+}
+
+/* Radio buttons in the theme red */
+.ewb .quiz-question input[type="radio"] {
+    accent-color: #c5192d;
+    margin-right: 8px;
+}
+
+/* Error message when a question is not answered */
+.ewb .quiz-error {
+    color: #c5192d;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Question box turns green if correct */
+.ewb .quiz-question.correct {
+    border-left-color: #198754;
+    background-color: #eaf6ef;
+}
+
+/* Question box turns red if wrong */
+.ewb .quiz-question.incorrect {
+    border-left-color: #c5192d;
+    background-color: #fde8eb;
+}
+
+/* Score box: only shows once JavaScript puts text in it */
+.ewb #quizResult:not(:empty) {
+    background-color: #ffffff;
+    border: 2px solid #c5192d
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+/* ---------- Buttons: red with white text, press effect ---------- */
+.ewb .btn-danger {
+    background-color: #c5192d;
+    color: #ffffff;
+    border: 2px solid #c5192d;
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 10px 24px;
+ 
+ 
+ 
+    transition: box-shadow 0.1s, background-color 0.1s, color 0.1s;
+}
+
+/* Hover: rises slightly */
+.ewb .btn-danger:hover {
+    background-color: #c5192d;
+    color: #ffffff;
+    
+    
+}
+
+/* Clicked: sinks down and swaps colours (white with red text) */
+.ewb .btn-danger:active {
+    background-color: #ffffff;
+    color: #c5192d;
+    border-color: #c5192d;
+   
+        
+}
+
+/* -Try Again button: the opposite (white with red text) - */
+.ewb .btn-outline-danger {
+    background-color: #ffffff;
+    color: #c5192d;
+    border: 2px solid #c5192d;
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 10px 24px;
+    box-shadow: 0 5px 0 #c5192d;
+    transition: box-shadow 0.1s, background-color 0.1s, color 0.1s;
+}
+
+.ewb .btn-outline-danger:hover {
+    background-color: #ffffff;
+    color: #c5192d;
+    
+}
+
+/* Clicked: turns red with white text */
+.ewb .btn-outline-danger:active {
+    background-color: #c5192d;
+    color: #ffffff;
+   
+}
+
+/* Keyboard users: clear outline when the button is selected with Tab */
+.ewb .btn:focus-visible {
+    outline: 3px solid #333333;
+    outline-offset: 3px;
+}
