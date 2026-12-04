@@ -1,3 +1,64 @@
+ HEAD
+body {
+    background-color: #faf6ee;
+}
+
+
+.bg-danger {
+    background-color: #c5192d !important;
+}
+
+
+
+
+.navbar .nav-link {
+    background-color: white;
+    color: #222;
+    padding: 10px 16px;
+    border-radius: 3px;
+}
+
+.navbar .nav-link:hover {
+    background-color: #eee;
+}
+
+.navbar .nav-link.active {
+    font-weight: bold;
+    color: #222;
+}
+
+/* content box */
+.content {
+    border: 1px dashed #ccc;
+    background-color: transparent;
+    text-align: left;
+	
+}
+
+.navbar-brand img{
+	 height: 70px; 
+	width: 75px;	 
+  
+}
+
+.fscc{
+	height: 150px;
+	width:190px;
+}
+.Skills{
+	height: 200px;
+	width:240px;
+
+
+.site-footer {
+    background-color: #c5192d;
+    color: white;
+    width: 100%;
+    padding: 25px 10px;
+    text-align: center ;
+}
+
+=======
 /*CSS Stylesheet*/
 
 /*To set a common style for the whole page*/
@@ -96,7 +157,7 @@ select{
 /*Used to style the footer of each and every page*/
 .site-footer{
 	background-color: #c5192d;
-<<<<<<< HEAD
+ HEAD
 }
 /* Edwin Tom CSS */
 /*Education Without Barriers*/
@@ -304,3 +365,4 @@ select{
     font-size: 1rem;
 }
 
+485914e8db91cdabc5a6f1537a2a815f4b8764e3
