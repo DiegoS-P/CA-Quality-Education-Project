@@ -1,95 +1,147 @@
+/* Whole page */
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f4f1ec;
-  color: #333333;
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 20px;
+	font-family: "Segoe UI", Arial, sans-serif;
+	background-color: #fff8f0;
+	color: #333333;
+	max-width: 900px;
+	margin: 0 auto;
+	padding: 20px;
 }
 
-nav {
-  background-color: #c5192d;
-  padding: 12px;
-  border-radius: 6px;
+/* Top banner */
+header {
+	background-color: #c5192d;
+	color: white;
+	text-align: center;
+	padding: 30px 20px;
+	border-radius: 20px;
 }
 
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-right: 15px;
+header h1 {
+	font-size: 40px;
+	margin: 5px 0;
 }
 
-nav a:hover {
-  text-decoration: underline;
+/* Small SDG 4 label above the title */
+.goal-number {
+	display: inline-block;
+	background-color: white;
+	color: #c5192d;
+	font-weight: bold;
+	padding: 4px 14px;
+	border-radius: 20px;
+	margin: 0;
 }
 
-h1 {
-  color: #c5192d;
+/* Dotted lines that split up the page */
+hr {
+	border: none;
+	border-top: 3px dotted #e8b4b8;
+	margin: 25px 0;
 }
 
-h2 {
-  color: #2a6f97;
-  border-bottom: 2px solid #2a6f97;
-  padding-bottom: 4px;
+/* Grid that holds the four cards */
+.cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	align-items: start;
+	gap: 20px;
 }
 
-h3 {
-  color: #2a6f97;
+/* Each target card */
+.card {
+	background-color: white;
+	padding: 20px;
+	border-radius: 16px;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
 }
 
-a {
-  color: #2a6f97;
+.card h2 {
+	color: #c5192d;
+	font-size: 20px;
+	margin: 5px 0;
 }
 
-section {
-  margin-top: 40px;
+/* Big emoji at the top of each card */
+.icon {
+	font-size: 40px;
+	margin: 0;
 }
 
-table {
-  border-collapse: collapse;
-  background-color: white;
+/* Extra info is hidden until Read more is clicked */
+.extra-info {
+	display: none;
 }
 
-th {
-  background-color: #2a6f97;
-  color: white;
+/* Quiz box */
+#quiz {
+	background-color: white;
+	padding: 20px;
+	border-radius: 16px;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
 }
 
-th,
-td {
-  border: 1px solid #999999;
-  padding: 8px;
+#quiz h2 {
+	color: #c5192d;
+	margin-top: 0;
 }
 
-input,
-textarea {
-  padding: 6px;
-  border: 1px solid #999999;
-  border-radius: 4px;
+/* Each quiz question */
+.question {
+	background-color: #fff8f0;
+	border: 2px solid #f0e0d0;
+	border-radius: 12px;
+	padding: 5px 15px 12px;
+	margin-bottom: 12px;
 }
 
+.question p {
+	font-weight: bold;
+}
+
+/* Put each answer on its own line */
+.question label {
+	display: block;
+	margin: 5px 0;
+	cursor: pointer;
+}
+
+/* Colours for right and wrong answers */
+.correct {
+	border-color: #3aa655;
+	background-color: #eafaee;
+}
+
+.wrong {
+	border-color: #e05555;
+	background-color: #fdeaea;
+}
+
+/* Buttons */
 button {
-  background-color: #c5192d;
-  color: white;
-  border: none;
-  padding: 8px 20px;
-  border-radius: 4px;
-  cursor: pointer;
+	background-color: #c5192d;
+	color: white;
+	border: none;
+	padding: 10px 22px;
+	border-radius: 30px;
+	font-family: inherit;
+	font-size: 15px;
+	cursor: pointer;
 }
 
 button:hover {
-  background-color: #a01424;
+	background-color: #a01424;
 }
 
+/* Quiz score */
+#quizResult {
+	font-weight: bold;
+	font-size: 20px;
+	color: #c5192d;
+}
+
+/* Footer */
 footer {
-  margin-top: 40px;
-  padding: 10px;
-  background-color: #333333;
-  color: white;
-  text-align: center;
-  border-radius: 6px;
-}
-
-footer p {
-  margin: 0;
+	text-align: center;
+	color: #888888;
 }

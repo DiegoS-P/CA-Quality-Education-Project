@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Quality Education</title>
+
+	<!-- Link to the stylesheet -->
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+	<!-- Top banner -->
+	<header>
+		<p class="goal-number">SDG 4</p>
+		<h1>Quality Education</h1>
+		<p>Every child deserves a fair chance to learn. Here are four ways the UN wants to make that happen by 2030.</p>
+	</header>
+
+	<!-- Line to split the banner from the cards -->
+	<hr>
+
+
+	<!-- The four target cards -->
+	<main class="cards">
+
+		<!-- Target 4.7 -->
+		<div class="card">
+			<p class="icon">🌍</p>
+			<h2>4.7 Global Citizenship</h2>
+			<p>Teach students about the planet, human rights and caring for people everywhere.</p>
+
+			<!-- Button that shows and hides the extra info -->
+			<button class="toggle-button">Read more</button>
+
+			<div class="extra-info">
+				<ul>
+					<li>Climate change and recycling</li>
+					<li>Human rights and equality</li>
+					<li>Respect for other cultures</li>
+				</ul>
+				<p>In Ireland we learn some of this in CSPE and Geography.</p>
+			</div>
+		</div>
+
+		<!-- Target 4.8 -->
+		<div class="card">
+			<p class="icon">🏫</p>
+			<h2>4.8 Safe Schools</h2>
+			<p>Build schools that are safe and work for every child, including children with disabilities.</p>
+
+			<button class="toggle-button">Read more</button>
+
+			<div class="extra-info">
+				<ul>
+					<li>Clean water so students don't get sick</li>
+					<li>Separate toilets so girls keep coming to school</li>
+					<li>Ramps for students in wheelchairs</li>
+				</ul>
+				<p>Students also need to feel safe from bullying.</p>
+			</div>
+		</div>
+
+		<!-- Target 4.9 -->
+		<div class="card">
+			<p class="icon">🎓</p>
+			<h2>4.9 Scholarships</h2>
+			<p>Give more students from poorer countries the money to go to college.</p>
+
+			<button class="toggle-button">Read more</button>
+
+			<div class="extra-info">
+				<ul>
+					<li>A scholarship never has to be paid back</li>
+					<li>Graduates often go home as doctors, engineers or teachers</li>
+					<li>Ireland does this through Irish Aid</li>
+				</ul>
+			</div>
+		</div>
+
+		<!-- Target 4.A -->
+		<div class="card">
+			<p class="icon">👩‍🏫</p>
+			<h2>4.A More Teachers</h2>
+			<p>Train more qualified teachers in developing countries.</p>
+
+			<button class="toggle-button">Read more</button>
+
+			<div class="extra-info">
+				<ul>
+					<li>Some classes have 50 to 60 kids</li>
+					<li>Many teachers never got proper training</li>
+					<li>Better pay helps teachers stay</li>
+				</ul>
+			</div>
+		</div>
+
+	</main>
+
+	<!-- Line to split the cards from the quiz -->
+	<hr>
+
+
+	<!-- Quiz section -->
+	<section id="quiz">
+		<h2>Quick Quiz</h2>
+		<p>Pick one answer for each question, then check your score.</p>
+
+		<!-- Question 1 -->
+		<div class="question">
+			<p>1. Which SDG is about Quality Education?</p>
+			<label><input type="radio" name="q1" value="a"> Goal 2</label>
+			<label><input type="radio" name="q1" value="b"> Goal 4</label>
+			<label><input type="radio" name="q1" value="c"> Goal 10</label>
+		</div>
+
+		<!-- Question 2 -->
+		<div class="question">
+			<p>2. What does a global citizen do?</p>
+			<label><input type="radio" name="q2" value="a"> Only cares about their own town</label>
+			<label><input type="radio" name="q2" value="b"> Travels to every country</label>
+			<label><input type="radio" name="q2" value="c"> Cares about people everywhere</label>
+		</div>
+
+		<!-- Question 3 -->
+		<div class="question">
+			<p>3. Why do some girls stop going to school?</p>
+			<label><input type="radio" name="q3" value="a"> No separate toilets</label>
+			<label><input type="radio" name="q3" value="b"> No computers</label>
+			<label><input type="radio" name="q3" value="c"> The day is too long</label>
+		</div>
+
+		<!-- Question 4 -->
+		<div class="question">
+			<p>4. What makes a scholarship different from a loan?</p>
+			<label><input type="radio" name="q4" value="a"> It's only for sports</label>
+			<label><input type="radio" name="q4" value="b"> You never pay it back</label>
+			<label><input type="radio" name="q4" value="c"> There is no difference</label>
+		</div>
+
+		<!-- Question 5 -->
+		<div class="question">
+			<p>5. How big can a class get in some poorer countries?</p>
+			<label><input type="radio" name="q5" value="a"> 10 to 15 kids</label>
+			<label><input type="radio" name="q5" value="b"> 20 to 25 kids</label>
+			<label><input type="radio" name="q5" value="c"> 50 to 60 kids</label>
+		</div>
+
+		<button id="checkButton">Check Answers</button>
+
+		<!-- The score is shown here -->
+		<p id="quizResult"></p>
+	</section>
+
+
+	<!-- Line above the footer -->
+	<hr>
+
+	<!-- Footer -->
+	<footer>
+		<p>Made by Aaron McDonnell</p>
+	</footer>
+
+
+	<!-- Link to the JavaScript file -->
+	<script src="script.js"></script>
+
+</body>
+</html>
