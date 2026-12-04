@@ -38,6 +38,7 @@ quizForm.onsubmit = function (event) {
 			score++;
 			box.classList.add("correct");
 		} else {
+			
 			box.classList.add("incorrect");
 			
 		}
