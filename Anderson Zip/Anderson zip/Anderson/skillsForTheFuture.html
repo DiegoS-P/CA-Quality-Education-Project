@@ -1,163 +1,94 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-    <title>Importance of Education</title>
 
-    <!-- Bootstrap CSS  -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+	<head>
+		<title>Importance of Education</title>
+		<!-- Bootstrap CSS (must come BEFORE your own stylesheet) -->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+		<!-- Your own stylesheet -->
+		<link rel="stylesheet" href="Styles/styles.css">
+	</head>
+	<body class="d-flex flex-column min-vh-100">
+		<!-- NAVBAR (component) -->
+		<div class="row-nav">
+			<nav class="navbar bg-danger" data-bs-theme="dark">
+				<div class="container-fluid">
+					<!-- Links to the other group webpages -->
+					<ul class="navbar-nav flex-row flex-wrap gap-3">
+						<li class="nav-item">
+							<a class="nav-link" href="index.html">Home Page</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="primarySecondaryEdu.html">Education for Everyone</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link active" href="skillsForTheFuture.html">Skills for the Future</a>
+						</li>
+						<li class="nav-item">
+							<!-- Active link shows the current webpage -->
+							<a class="nav-link" aria-current="page" href="eduWithoutBarriers.html">
+								Education Without Barriers
+							</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="aaron.html">Sustainable Future</a>
+						</li>
+					</ul>
+				</div>
+			</nav>
+		</div>
+		<!-- MAIN CONTENT: container, then rows, then columns -->
+		<main class="container my-4 flex-grow-1">
+			<!-- Row 1: title and author details -->
+			<div class="col-header">
+				<h1>Skill for the future education without Barrier</h1>
+				<p>
+				Making quality education accessible to everyone.
+				</p>
+			</div>
+			<div class="container my-4">
+				<div class="card border-secondary mx-auto" style="max-width: 350px;">
 
-    <!-- Your own stylesheet -->
-    <link rel="stylesheet" href="stylesheet.css">
-</head>
-<body class="d-flex flex-column min-vh-100">
+				</div>
+			</div>
+			<!-- Row 2: content box (card component) -->
+			<div class="row">
+				<div class="col-12">
+					<div class="card p-4 content">
+						<h3>1. University Access</h3>
+						<p>Higher education gives students the knowledge and skills needed to achieve their career goals. However, many students face barriers such as financial difficulties, limited opportunities and lack of information.</p>
+						<p>We should encourage equal access to universities and colleges by:</p>
+						<ul>
+							<li>Providing more educational opportunities for students.</li>
+							<li>Offering guidance about university courses and career options.</li>
+							<li>Supporting students from disadvantaged backgrounds.</li>
+							<li>Promoting equal opportunities regardless of financial background.</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</main>
+		<!-- FOOTER -->
+		<footer class="bg-danger text-dark py-4">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-6 mb-3 mb-md-0">
+						<div class="logo">LOGO</div>
+						<p class="mt-2 mb-0 small">Your short brand description goes here.</p>
+					</div>
+					<div class="col-md-6 text-md-end">
+						<h6 class="fw-bold">Contact information</h6>
+						<p class="mb-1 small">hello@example.com</p>
+						<p class="mb-1 small">+353 000 000 0000</p>
+						<p class="mb-0 small">123 Street Name, City, Country</p>
+					</div>
+				</div>
+				<hr>
+				<p class="mb-0 small">&copy; Your brand. All rights reserved.</p>
+			</div>
+		</footer>
+		<!-- Bootstrap JS (needed for the mobile menu button) -->
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-    <!-- NAVBAR -->
-    <nav class="navbar navbar-expand-lg bg-danger">
-        <div class="container-fluid px-4">
-            <a class="navbar-brand logo" href="home.html"><img src="logo.png" alt="Skill For future "></a>
-
-            <!-- Button that appears on small screens -->
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <div class="collapse navbar-collapse justify-content-end" id="menu">
-                <ul class="navbar-nav gap-2">
-                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="home.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="Page1.html">Education for every one</a></li>
-                    <li class="nav-item"><a class="nav-link" href="Page2.html">Skill for future</a></li>
-                    <li class="nav-item"><a class="nav-link" href="Page3.html">Education without Barrier</a></li>
-                    <li class="nav-item"><a class="nav-link" href="Page4.html">Sustainable future</a></li>
-                    <li class="nav-item"><a class="nav-link" href="Page5.html">Contact</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <!-- MAIN CONTENT -->
-    <main class="container my-4 flex-grow-1">
-
-        <!-- Row 1: title and author details -->
-        <div class="row text-center mb-3">
-            <div class="col-12">
-                <h2>Skill for the future education without Barrier</h2>
-                <h5>Author: Anderson Isidore Robert Kingsly</h5>
-                <h5>Student Id: x526118076</h5>
-            </div>
-        </div>
-		<!--Introduction-->
-        <div class="row">
-            <div class="col-12">
-                <div class="card p-4 content">
-                    <h3>Introduction</h3>
-
-                    <p>Every student is entitled to a high-quality educational experience, and future opportunities are guaranteed.
-
-Educational experiences are important to success in the future. Many students, however, encounter the problems of quality university education because of the problems of financial difficulties and less opportunities.
-
-We want to emphasize the need for pursuing higher education and learning that is readily available, affordable, and provides the opportunity to build skills for the future. All children and young people have a right to learn, develop and shape a better future, irrespective of their financial circumstances.</p>
-
-                    <p>We should encourage equal access to universities and colleges by:</p>
-
-                    
-                </div>
-            </div>
-        </div>
-		<br>
-		
-        <!--(University Acess)  -->
-        <div class="row">
-            <div class="col-12">
-                <div class="card p-4 content">
-                    <h3>1. University Access</h3>
-
-                    <p>Higher education gives students the knowledge and skills needed to survie in the world real time, By which they surround around with different people with a different way of thinking. So they will face many problems and come up with variety of idea   However, many students face barriers such as financial difficulties, limited opportunities and lack of information.</p>
-
-                    <p>We should encourage equal access to universities and colleges by:</p>
-
-                    <ul>
-                        <li>Providing more educational opportunities for students.</li>
-                        <li>Offering guidance about university courses and career options.</li>
-                        <li>Supporting students from disadvantaged backgrounds.</li>
-                        <li>Promoting equal opportunities regardless of financial background.</li>
-						<li> Equal rights for the students</li>
-						
-                    </ul>
-                </div>
-            </div>
-        </div>
-		<br>
-		
-		<!-- (Afordable tution and financial support) --> 
-        <div class="row">
-            <div class="col-12">
-                <div class="card p-4 content">
-                    <h3>2. Afordable tution and financial support</h3>
-
-                    <p>For the students who could afford the fees there are many scheme open for them, where they can check their eligibility and enroll.</p>
-
-                    <p>There are schemes like :</p>
-
-                    <ul>
-                        <li> <a href="https://www.creditunion.ie/blog/mature-student-grants-and-supports/">SUSI GRANT :</a>The important thing is that SUSI isn't a loan. It's a student grant, meaning eligible students receive financial assistance that generally does not need to be repaid.<a href="https://www.susi.ie/eligibility-reckoner-app-irish/index.html">SUSI eligibility indicator</a> You can also vist this website to check u are a eligible candidate or not. </li>
-                        <li> <a href="https://www.ncirl.ie/Study/Fees-and-Grants/Financial-Support/Student-Assistance-Fund/TabPath/1627?utm_source=chatgpt.com">Student Assistance Fund (SAF) :</a> The SAF is a government-funded support scheme in Ireland that helps students who are experiencing financial difficulties while studying.Examples of expenses it may help with:Rent and accommodation costs, Food and basic living expenses, Electricity and heating bills, Books and study materials.</li>
-                        <li><a href="https://www.ncirl.ie/Study/Fees-and-Grants/Financial-Support/Student-Assistance-Fund/TabPath/1627?utm_source=chatgpt.com">NCI Free Fees Initiative :</a>Under the Irish Government's Free Fees Initiative, full-time undergraduate Irish and EU nationals who have lived in an EU Member State for at least three of the past five years do not have to pay tuition fees for eligible courses at the National College of Ireland (NCI) [1.1.1]. The scheme covers full-time undergraduate programmes lasting at least two years</li>
-                        
-						<center> <img class="fscc" src="scholarship.png" alt= "Fscc (Financial Services Compensation Scheme) " > </center>
-                    </ul>
-					
-                </div>
-            </div>
-        </div>		
-		
-		<br>
-        <!--(Skills for employment)  -->
-        <div class="row">
-            <div class="col-12">
-                <div class="card p-4 content">
-                    <h3>3.Skills for employment</h3>
-
-                    <p>Skills for employment are essential for helping individuals prepare for the modern workplace. Education alone is not always enough to secure a job; employers also look for practical knowledge, communication, teamwork, problem-solving and digital skills. Providing students with opportunities to develop these abilities helps them become more confident, independent and prepared for future career challenges.</p>
-
-                    
-
-                    <ul>
-                        <li>Communication Skills: The ability to express ideas clearly and communicate effectively with others.</li>
-                        <li>Digital Skills: Understanding technology, computer applications, programming and digital tools.</li>
-                        <li>Problem-Solving: Identifying challenges and finding effective solutions.</li>
-                        <li>Teamwork: Working collaboratively with people from different backgrounds</li>
-						<li>Critical Thinking: Analysing information and making informed decisions.</li>
-						<center> <img class="Skills" src="skills.png" alt= "skills image " > </center>
-                    </ul>
-                </div>
-            </div>
-        </div>
-		<br>		
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer class="bg-danger text-dark py-4">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 mb-3 mb-md-0">
-                    <div class="logo"><img src="logo.png" alt="Skill For future "></div>
-                    <p class="mt-2 mb-0 small">Your short brand description goes here.</p>
-                </div>
-                <div class="col-md-6 text-md-end">
-                    <h6 class="fw-bold">Contact information</h6>
-                    <p class="mb-1 small">hello@example.com</p>
-                    <p class="mb-1 small">+353 000 000 0000</p>
-                    <p class="mb-0 small">123 Street Name, City, Country</p>
-                </div>
-            </div>
-            <hr>
-            <p class="mb-0 small">&copy; Your brand. All rights reserved.</p>
-        </div>
-    </footer>
-
-    <!-- Bootstrap JS (needed for the mobile menu button) -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-</body>
+	</body>
 </html>

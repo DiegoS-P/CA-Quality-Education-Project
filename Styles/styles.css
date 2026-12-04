@@ -39,3 +39,66 @@
 	color: #222226;
 	background-color: #c5192d;
 }
+// Anderson Css//
+
+body {
+    background-color: #faf6ee;
+}
+
+
+.bg-danger {
+    background-color: #c5192d !important;
+}
+
+/* Logo box */
+.logo {
+    display: inline-block;
+    border: 1px solid #111;
+    padding: 10px 20px;
+    font-weight: bold;
+    color: #111;
+}
+
+
+.navbar .nav-link {
+    background-color: white;
+    color: #222;
+    padding: 10px 16px;
+    border-radius: 3px;
+}
+
+.navbar .nav-link:hover {
+    background-color: #eee;
+}
+
+.navbar .nav-link.active {
+    font-weight: bold;
+    color: #222;
+}
+
+/* Dashed content box from the wireframe */
+.content {
+    border: 1px dashed #ccc;
+    background-color: transparent;
+    text-align: left;
+	
+}
+
+.navbar-brand img{
+	 height: 70px; 
+	width: 75px;	 
+  
+}
+
+.fscc{
+	height: 150px;
+	width:190px;
+}
+.Skills{
+	height: 200px;
+	width:240px;
+}
+footer .logo img {
+    height: 70px;
+    width: auto;
+}
