@@ -1,12 +1,12 @@
 /*CSS Stylesheet*/
 
-
+/*To set a common style for the whole page*/
 body{
 	color: #222226;
 	background-color: #faf6ee;
 }
 
-/* */
+/*To style the navbar on top of each page*/
 .navbar{
 	position: sticky;
 	top: 0;
@@ -71,6 +71,27 @@ hr{
 	height: auto;
 }
 
+/*Quizz Style*/
+input[type="radio"]{
+	accent-color: #c5192d;
+	outline: none;
+}
+input[type="number"]{
+	width: 15%;
+	padding: 0.5;
+	border: 2px solid #c5192d;
+	border-radius: 5px;
+	outline: none;
+	background-color: inherit;	
+}
+select{
+	width:15%;
+	cursor: pointer;
+	color: #222226;
+	border: 2px solid #c5192d;
+	border-radius:5px;
+	outline:none;
+}	
 
 /*Used to style the footer of each and every page*/
 .footer{

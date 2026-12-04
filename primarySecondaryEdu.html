@@ -5,8 +5,8 @@
 <html lang="en">
 	<head>
 	
-		<title>Primary and Secondary Access and Quality Education</title>
-		<meta name="Description" content="Webpage to talk about Primary and Secondary Education and Equal Access to quality Education">
+		<title>Education for Everyone</title>
+		<meta name="Description" content="Webpage to talk about Primary and Secondary Education and Equal Access to Quality Education">
 		<meta name="Author" content="Diego Picinatto">
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
@@ -100,43 +100,58 @@
 					<hr>
 					<h4>Question 1: By which year does the Quality Education aims to achieve its mission?</h4>
 					<form>
-						<input type="number" min="1900" max="2099" step="1" value="2000" id="q1" name="question1">
+						<input type="number" min="1900" max="2099" step="1" placeholder="2000" id="q1" name="question1">
 					</form>
 					<hr>
-					<h4>Question 2:</h4>
+					<h4>Question 2: Complete the sentence with its right option:</h4>
 					<form>
-						
+						<p> <strong style="color: #c5192d">4.1.2</strong> Completion rate ______________________</p>
+						<p>Options:</p>
+						<select id="q2" name="question2">
+							<option value="selector">Choose one...</option>
+							<option value="a">Primary education, Lower Secondary education, Upper Secondary education</option>
+							<option value="b">First studies, Lower Secondary education, Upper Middle education</option>
+							<option value="c">Primary education, Lower Secondary studies, Higher Secondary education</option>
+							<option></option>
+						</select>
 					</form>
 					<hr>
 					<h4>Question 3: Which groups, ethnicity, or sex does the Quality Education focus on?</h4>
 					<form>
-						<input type="radio" value="Only boys and girls" id="q3o1" name="question3">
+						<input type="radio" value="a" id="q3o1" name="question3">
 						<label for="q3o1">Only boys and girls</label><br>
-						<input type="radio" value="Only indigenous people" id="q3o2" name="question3">
+						<input type="radio" value="b" id="q3o2" name="question3">
 						<label for="q3o2">Only indigenous people</label><br>
-						<input type="radio" value="Only people with disabilities" id="q3o3" name="question3">
+						<input type="radio" value="c" id="q3o3" name="question3">
 						<label for="q3o3">Only people with disabilities</label><br>
-						<input type="radio" value="All of the groups cited above" id="q3o4" name="question3">
+						<input type="radio" value="d" id="q3o4" name="question3">
 						<label for="q3o4">All of the groups cited above</label><br>
 					</form>
 					<hr>
 					<h4>Question 4: How many Indicators are in total?</h4>
 					<form>
-						<select id="q4" name="Question4">
-							<option value="Choose one...">Choose one...</option>
-							<option value="5 Indicators">5 Indicators</option>
-							<option value="4 Indicators">4 Indicators</option>
-							<option value="8 Indicators">8 Indicators</option>
-							<option value="2 Indicators">2 Indicators</option>
+						<select id="q4" name="question4">
+							<option value="selector">Choose one...</option>
+							<option value="a">5 Indicators</option>
+							<option value="b">4 Indicators</option>
+							<option value="c">8 Indicators</option>
+							<option value="d">2 Indicators</option>
 						</select>
 					</form>
 					<hr>
-					<h4>Question 5:</h4>
+					<h4>Question 5: What is the age month that they use to track development and health in children?</h4>
 					<form>
-						
+						<input type="radio" value="a" id="q5o1" name="question5">
+						<label for="q5o1">20-49 Months</label><br>
+						<input type="radio" value="b" id="q5o2" name="question5">
+						<label for="q5o2">50-64 Months</label><br>
+						<input type="radio" value="c" id="q5o3" name="question5">
+						<label for="q5o3">18-24 Months</label><br>
+						<input type="radio" value="d" id="q5o4" name="question5">
+						<label for="q5o4">24-59 Months</label><br>
 					</form>
 					<hr>
-					<button type="submit" class="submit-quizz">Submit Answer</button> <a href="skillsForTheFuture.html" class="next-quizz">Next Quizz</a>
+					<button type="submit" class="submit-quizz" id="sub-quizz1">Submit Answer</button> <a href="skillsForTheFuture.html" class="next-quizz">Next Quizz</a>
 				</section>
 			</main>
 		</section>
