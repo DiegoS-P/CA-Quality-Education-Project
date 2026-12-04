@@ -1,10 +1,64 @@
-/*CSS Stylesheet*/
-
-/*To set a common style for the whole page*/
-body{
-	color: #222226;
-	background-color: #faf6ee;
+body {
+    background-color: #faf6ee;
 }
+
+
+.bg-danger {
+    background-color: #c5192d !important;
+}
+
+
+
+
+.navbar .nav-link {
+    background-color: white;
+    color: #222;
+    padding: 10px 16px;
+    border-radius: 3px;
+}
+
+.navbar .nav-link:hover {
+    background-color: #eee;
+}
+
+.navbar .nav-link.active {
+    font-weight: bold;
+    color: #222;
+}
+
+/* content box */
+.content {
+    border: 1px dashed #ccc;
+    background-color: transparent;
+    text-align: left;
+	
+}
+
+.navbar-brand img{
+	 height: 70px; 
+	width: 75px;	 
+  
+}
+
+.fscc{
+	height: 150px;
+	width:190px;
+}
+.Skills{
+	height: 200px;
+	width:240px;
+}
+
+.site-footer {
+    background-color: #c5192d;
+    color: white;
+    width: 100%;
+    padding: 25px 10px;
+    text-align: center ;
+}
+
+
+/*CSS Stylesheet*/
 
 /*To style the navbar on top of each page*/
 .navbar{
@@ -78,7 +132,7 @@ input[type="radio"]{
 }
 input[type="number"]{
 	width: 15%;
-	padding: 0.5;
+	padding: 0.5rem;;
 	border: 2px solid #c5192d;
 	border-radius: 5px;
 	outline: none;
@@ -96,7 +150,7 @@ select{
 /*Used to style the footer of each and every page*/
 .site-footer{
 	background-color: #c5192d;
-<<<<<<< HEAD
+
 }
 /* Edwin Tom CSS */
 /*Education Without Barriers*/
@@ -110,7 +164,7 @@ select{
     object-fit: cover;
     margin: 0 auto;
     border-radius: 12px;
-    border: 3px solid var(--ewb-red);
+    border: 3px solid #c5192d;
     transition: transform 0.4s;
 	
 }
@@ -199,7 +253,7 @@ select{
 /* Score box: only shows once JavaScript puts text in it */
 .ewb #quizResult:not(:empty) {
     background-color: #ffffff;
-    border: 2px solid #c5192d
+    border: 2px solid #c5192d;
     border-radius: 8px;
     padding: 16px;
     text-align: center;
