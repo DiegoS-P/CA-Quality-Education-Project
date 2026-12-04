@@ -5,14 +5,16 @@
 <html lang="en">
 	<head>
 	
-		<title>Primary and Secondary Access and Quality Education</title>
-		<meta name="Description" content="Webpage to talk about Primary and Secondary Education and Equal Access to quality Education">
+		<title>Education for Everyone</title>
+		<meta name="Description" content="Webpage to talk about Primary and Secondary Education and Equal Access to Quality Education">
 		<meta name="Author" content="Diego Picinatto">
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<!--Bootstrap Link-->
-		<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+		<!--Styles File Link-->
 		<link rel="stylesheet" href="Styles/styles.css">
+		<!--Scripts File Link-->
 		<script src="Scripts/external.js"></script>
 		
 	</head>	
@@ -21,7 +23,7 @@
 		<!--Header Section-->
 		<section>
 			<div class="row-nav">
-				<nav class="navbar bg-danger" data-bs-theme="dark">
+				<nav class="navbar">
 					<div class="container-fluid">
 						<!-- Links to the other group webpages -->
 						<ul class="navbar-nav flex-row flex-wrap gap-3">
@@ -29,13 +31,13 @@
 								<a class="nav-link" href="index.html">Home Page</a>
 							</li>
 							<li class="nav-item">
-								<a class="nav-link active" href="primarySecondaryEdu.html">Education for Everyone</a>
+								<a class="nav-link active" aria-current="page" href="primarySecondaryEdu.html">Education for Everyone</a>
 							</li>
 							<li class="nav-item">
 								<a class="nav-link" href="skillsForTheFuture.html">Skills for the Future</a>
 							</li>
 							<li class="nav-item">
-								<a class="nav-link" aria-current="page" href="eduWithoutBarriers.html">
+								<a class="nav-link" href="eduWithoutBarriers.html">
 									Education Without Barriers
 								</a>
 							</li>
@@ -48,41 +50,116 @@
 			</div>
 		</section>
 		<!--Main Content Section-->
-		<section>
-			<div class="container">
-				<div class="row">
-					<div class="col-header">
-						<h1>Education for Everyone</h1>	
-						<p>Primary and Secondary Education and Equal Access and Quality to Everyone</p>
-					</div>
-					<div class="container my-4">
-						<div class="card border-secondary mx-auto" style="max-width: 350px;">
-							<div class="card-body text-center p-3">
-								<p class="mb-1">
-									<strong>Author :</strong> Diego Picinatto
-								</p>
-								<p class="mb-0 small text-muted">
-								<strong>Student ID:</strong> x25294313
-								</p>
-							</div>
+		<section class="main container">
+			<main>
+				<!--Header and Explanation Container-->
+				<div class="container">
+					<div class="row">
+						<div class="col-header">
+							<h1>Education for Everyone</h1>	
+							<p>Primary and Secondary Education - Equal Access and Quality to Everyone</p>
 						</div>
 					</div>
-					<div class="col">
-						<h3>Primary and Secondary Education</h3>
-						<p>Here is going to be the column for a small context of what is Primary and Secondary Education Goal</p>
-					</div>
-					<div class="col">
-						<h3>Access and Quality Education</h3>
-						<p>Here is going to be the column for a small context of what is Equal Access to Quality Education</p>
+				</div>
+				<!--Main Content Container-->
+				<div class="container">
+					
+				</div>
+				<div class="main-content-heading d-flow-root">
+					<div class="row">
+						<div class="col-12">
+							<h3> 4.1 Primary and Secondary Education</h3>
+							<img src="Assets/4-1Icon.svg" class="flow-img col-12 col-md-3 float-md-start mb-3 me-md-4" alt="Image for the 4.1 Topic from Quality Education">
+							<p>The first subtopic approached on Quality Education is that by 2030, Ensure Free Primary and Secondary Education for everyone. Divided in indicators.<br>
+							
+							Based on 2 indicators:<br>
+							
+							<strong style="color: #c5192d">4.1.1</strong> Proportion of children and young people (a) In grades 2/3; (b) At the end of Primary; (c) At the end of lower secondary achieving at least a minimum proficiency level in (i) reading and (ii) mathematics, by sex;<br>
+							
+							<strong style="color: #c5192d">4.1.2</strong> Completion rate (Primary education, Lower Secondary education, Upper Secondary education).
+							</p>
+						</div>
+						<div class="col-12">
+							<h3> 4.2 Access and Quality Education</h3>
+							<img src="Assets/4-2Icon.svg" class="flow-img col-12 col-md-3 float-md-start mb-3 me-md-4" alt="Image for the 4.2 Topic from Quality Education">
+							<p>Followed by its second subtopic, ensure Equal Access and Quality to Pre-primary Education. As well diveded in indicators.<br>
+							
+							Based on 2 indicators:<br>
+							
+							<strong style="color: #c5192d">4.2.1</strong> Proportion of children aged 24-59 months who are developmentally on track in health, learning and psychosocial well-being by sex.<br>			
+							
+							<strong style="color: #c5192d">4.2.2</strong> Participation rate in organized learning (one year before the official primary entry age), by sex.
+							</p>
+						</div>
 					</div>
 				</div>
-			</div>
-			
+				<!--Quizz Section-->
+				<section>
+					<hr>
+					<h2>This is a Quizz based on subtopic <strong style="color: #c5192d">4.1</strong> and <strong style="color: #c5192d">4.2</strong></h2>
+					<hr>
+					<h4>Question 1: By which year does the Quality Education aims to achieve its mission?</h4>
+					<form>
+						<input type="number" min="1900" max="2099" step="1" placeholder="2000" id="q1" name="question1">
+					</form>
+					<hr>
+					<h4>Question 2: Complete the sentence with its right option:</h4>
+					<form>
+						<p> <strong style="color: #c5192d">4.1.2</strong> Completion rate ______________________</p>
+						<p>Options:</p>
+						<select id="q2" name="question2">
+							<option value="selector">Choose one...</option>
+							<option value="a">Primary education, Lower Secondary education, Upper Secondary education</option>
+							<option value="b">First studies, Lower Secondary education, Upper Middle education</option>
+							<option value="c">Primary education, Lower Secondary studies, Higher Secondary education</option>
+							<option></option>
+						</select>
+					</form>
+					<hr>
+					<h4>Question 3: Which groups, ethnicity, or sex does the Quality Education focus on?</h4>
+					<form>
+						<input type="radio" value="a" id="q3o1" name="question3">
+						<label for="q3o1">Only boys and girls</label><br>
+						<input type="radio" value="b" id="q3o2" name="question3">
+						<label for="q3o2">Only indigenous people</label><br>
+						<input type="radio" value="c" id="q3o3" name="question3">
+						<label for="q3o3">Only people with disabilities</label><br>
+						<input type="radio" value="d" id="q3o4" name="question3">
+						<label for="q3o4">All of the groups cited above</label><br>
+					</form>
+					<hr>
+					<h4>Question 4: How many Indicators are in total?</h4>
+					<form>
+						<select id="q4" name="question4">
+							<option value="selector">Choose one...</option>
+							<option value="a">5 Indicators</option>
+							<option value="b">4 Indicators</option>
+							<option value="c">8 Indicators</option>
+							<option value="d">2 Indicators</option>
+						</select>
+					</form>
+					<hr>
+					<h4>Question 5: What is the age month that they use to track development and health in children?</h4>
+					<form>
+						<input type="radio" value="a" id="q5o1" name="question5">
+						<label for="q5o1">20-49 Months</label><br>
+						<input type="radio" value="b" id="q5o2" name="question5">
+						<label for="q5o2">50-64 Months</label><br>
+						<input type="radio" value="c" id="q5o3" name="question5">
+						<label for="q5o3">18-24 Months</label><br>
+						<input type="radio" value="d" id="q5o4" name="question5">
+						<label for="q5o4">24-59 Months</label><br>
+					</form>
+					<hr>
+					<button type="submit" class="submit-quizz" id="sub-quizz1">Submit Answer</button> <a href="skillsForTheFuture.html" class="next-quizz">Next Quizz</a>
+				</section>
+			</main>
 		</section>
+		
 		<!--Footer Content Section-->
 		<section>
 			<div class="footer">
-				<footer class="bg-danger text-white text-center p-3 mt-4">
+				<footer class="text-center p-3">
 					<p class="mb-0">
 						Education for Everyone | Diego Picinatto
 					</p>
