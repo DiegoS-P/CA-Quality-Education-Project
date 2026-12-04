@@ -15,7 +15,7 @@
 }
 
 .card{
-	background-color: inherit;
+	background-color:inherit;
 	color: #222226;
 	border-radius:12px;
 	border: 2px solid #ddd
@@ -39,7 +39,8 @@
 	color: #222226;
 	background-color: #c5192d;
 }
-/* Edwin Tom CSS , Education Without Barriers*/
+/* Edwin Tom CSS */
+/*Education Without Barriers*/
 
 /*image css*/
 .ewb .card-img-square {
@@ -52,7 +53,6 @@
     border-radius: 12px;
     border: 3px solid var(--ewb-red);
     transition: transform 0.4s;
-	
 	
 }
 
@@ -76,11 +76,10 @@
     text-align: center;
 }
 
-
 .ewb .card-split-text {
     flex: 1;
 }
-/* ---------- Quiz ---------- */
+/*Quiz*/
 
 .ewb .quiz-question {
     background-color: #ffffff;
@@ -95,10 +94,8 @@
     font-size: 1.1rem;
     font-weight: 600;
     margin-bottom: 10px;
-	
 }
-
-/* Each answer is a clickable row */
+/* Clickable Button */
 .ewb .quiz-question label {
     display: block;
     padding: 8px 12px;
@@ -150,7 +147,7 @@
     font-size: 1.2rem;
     font-weight: 600;
 }
-/* ---------- Buttons: red with white text, press effect ---------- */
+/* Buttons: red with white text, press effect */
 .ewb .btn-danger {
     background-color: #c5192d;
     color: #ffffff;
@@ -158,21 +155,16 @@
     border-radius: 8px;
     font-weight: 600;
     padding: 10px 24px;
- 
- 
- 
-    transition: box-shadow 0.1s, background-color 0.1s, color 0.1s;
+	transition: box-shadow 0.1s, background-color 0.1s, color 0.1s;
 }
 
-/* Hover: rises slightly */
+/* Hover */
 .ewb .btn-danger:hover {
     background-color: #c5192d;
-    color: #ffffff;
-    
-    
+    color: #ffffff;   
 }
 
-/* Clicked: sinks down and swaps colours (white with red text) */
+/* When Clicked */
 .ewb .btn-danger:active {
     background-color: #ffffff;
     color: #c5192d;
@@ -181,7 +173,7 @@
         
 }
 
-/* -Try Again button: the opposite (white with red text) - */
+/*-Try Again button: the opposite (white with red text) - */
 .ewb .btn-outline-danger {
     background-color: #ffffff;
     color: #c5192d;
@@ -205,12 +197,6 @@
     color: #ffffff;
    
 }
-
-/* Keyboard users: clear outline when the button is selected with Tab */
-.ewb .btn:focus-visible {
-    outline: 3px solid #333333;
-    outline-offset: 3px;
-}
 .ewb .card-heading {
     background-color: #c5192d;
     color: #ffffff;
@@ -221,17 +207,30 @@
     margin: 0;                        
     
 }
-/* -- Google Fonts -- */
-
+/*Google Fonts*/
 .ewb {
     font-family: "Playfair Display", serif;
 }
-
-
 .ewb h1,
 .ewb h2,
 .ewb legend {
     font-family: "Sansita", sans-serif;
     font-weight: 700;
+}
+/* Footer*/
+.ewb .site-footer {
+    background-color: #c5192d;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+.ewb .site-footer p {
+    margin: 4px 0;
+    font-size: 0.9rem;
+}
+.ewb .footer-title {
+    font-weight: 700;
+    font-size: 1rem;
 }
 
