@@ -1,3 +1,4 @@
+ HEAD
 body {
     background-color: #faf6ee;
 }
@@ -57,3 +58,311 @@ body {
     text-align: center ;
 }
 
+=======
+/*CSS Stylesheet*/
+
+/*To set a common style for the whole page*/
+body{
+	color: #222226;
+	background-color: #faf6ee;
+}
+
+/*To style the navbar on top of each page*/
+.navbar{
+	position: sticky;
+	top: 0;
+	margin:2px;
+	--bs-navbar-color: #F3F6F4;
+	--bs-navbar-hover-color:#f8d7da;
+	 --bs-navbar-active-color: #ffffff;
+	background-color: #c5192d;
+}
+
+
+/* */
+.col-header{
+	margin-top:10px;
+	text-align: center;
+}
+
+/* */
+.main-content-heading{
+	h3{
+		color: #F3F6F4;
+		background-color: #c5192d;
+		text-align: center;
+	}
+	img{
+		width: 10rem; 
+		height: auto;
+	}
+}
+
+/*Used to style the line in between contents blocks in all the pages*/
+hr{
+	margin-top: 1rem;
+	margin-bottom: 1rem;
+	border-style: solid;
+	border-width: 2px; 
+	border-color: #c5192d;
+}
+
+/*Used to style each and every button of submit, next page or more info used in all pages*/
+.info-btn, .cert-button, .submit-quizz, .next-quizz{
+	background-color: #c5192d;
+	color: #F3F6F4;
+	padding: 10px 20px;
+	text-align: center;
+	border-radius: 5px;
+	text-decoration: none;
+	display: inline-block;
+}
+
+/*Used to style bootstrap cards on Index.html*/
+.card{
+	background-color:inherit;
+	color: #222226;
+}
+
+/*Used to style the image used on Quality Education Explanation Paragraph on Index.html*/
+.flow-img{
+	border: 4px solid black;
+	padding: 3px;
+	width: 18rem;
+	height: auto;
+}
+
+/*Quizz Style*/
+input[type="radio"]{
+	accent-color: #c5192d;
+	outline: none;
+}
+input[type="number"]{
+	width: 15%;
+	padding: 0.5;
+	border: 2px solid #c5192d;
+	border-radius: 5px;
+	outline: none;
+	background-color: inherit;	
+}
+select{
+	width:15%;
+	cursor: pointer;
+	color: #222226;
+	border: 2px solid #c5192d;
+	border-radius:5px;
+	outline:none;
+}	
+
+/*Used to style the footer of each and every page*/
+.site-footer{
+	background-color: #c5192d;
+ HEAD
+}
+/* Edwin Tom CSS */
+/*Education Without Barriers*/
+
+/*image css*/
+.ewb .card-img-square {
+	display: block;
+    width: 100%;
+    max-width: 200px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    margin: 0 auto;
+    border-radius: 12px;
+    border: 3px solid var(--ewb-red);
+    transition: transform 0.4s;
+	
+}
+
+.ewb .img-caption{
+	text-align: center;
+
+}
+/* background color*/
+.ewb{
+	background-color:#faf6ee;
+}
+.ewb .card-split {
+    display: flex;             
+    align-items: center;       
+    gap: 24px;                 
+}
+
+/* Left side: fixed width for the image and caption */
+.ewb .card-split-img {
+    flex: 0 0 200px;           
+    text-align: center;
+}
+
+.ewb .card-split-text {
+    flex: 1;
+}
+/*Quiz*/
+
+.ewb .quiz-question {
+    background-color: #ffffff;
+    border-left: 5px solid #c5192d;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.ewb .quiz-question legend {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+/* Clickable Button */
+.ewb .quiz-question label {
+    display: block;
+    padding: 8px 12px;
+    margin-bottom: 6px;
+    border: 1px solid #e5e5e5;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+	
+}
+
+.ewb .quiz-question label:hover {
+    background-color: #faf6ee;
+    border-color: #c5192d;
+}
+
+/* Radio buttons in the theme red */
+.ewb .quiz-question input[type="radio"] {
+    accent-color: #c5192d;
+    margin-right: 8px;
+}
+
+/* Error message when a question is not answered */
+.ewb .quiz-error {
+    color: #c5192d;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Question box turns green if correct */
+.ewb .quiz-question.correct {
+    border-left-color: #198754;
+    background-color: #eaf6ef;
+}
+
+/* Question box turns red if wrong */
+.ewb .quiz-question.incorrect {
+    border-left-color: #c5192d;
+    background-color: #fde8eb;
+}
+
+/* Score box: only shows once JavaScript puts text in it */
+.ewb #quizResult:not(:empty) {
+    background-color: #ffffff;
+    border: 2px solid #c5192d
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+/* Buttons: red with white text, press effect */
+.ewb .btn-danger {
+    background-color: #c5192d;
+    color: #ffffff;
+    border: 2px solid #c5192d;
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 10px 24px;
+	transition: box-shadow 0.1s, background-color 0.1s, color 0.1s;
+}
+
+/* Hover */
+.ewb .btn-danger:hover {
+    background-color: #c5192d;
+    color: #ffffff;   
+}
+
+/* When Clicked */
+.ewb .btn-danger:active {
+    background-color: #ffffff;
+    color: #c5192d;
+    border-color: #c5192d;
+   
+        
+}
+
+/*Try Again button: the opposite (white with red text) */
+.ewb .btn-outline-danger {
+    background-color: #ffffff;
+    color: #c5192d;
+    border: 2px solid #c5192d;
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 10px 24px;
+    box-shadow: 0 5px 0 #c5192d;
+    transition: box-shadow 0.1s, background-color 0.1s, color 0.1s;
+}
+
+.ewb .btn-outline-danger:hover {
+    background-color: #ffffff;
+    color: #c5192d;
+    
+}
+
+/* Clicked: turns red with white text */
+.ewb .btn-outline-danger:active {
+    background-color: #c5192d;
+    color: #ffffff;
+   
+}
+.ewb .card-heading {
+    background-color: #c5192d;
+    color: #ffffff;
+    text-align: center;
+    font-size: 1.4rem;
+    font-weight: 600;
+    padding: 12px 16px;
+    margin: 0;                        
+    
+}
+/*Google Fonts*/
+.ewb {
+    font-family: "Playfair Display", serif;
+}
+.ewb h1,
+.ewb h2,
+.ewb legend {
+    font-family: "Sansita", sans-serif;
+    font-weight: 700;
+}
+/* Footer*/
+.ewb .site-footer {
+    background-color: #c5192d;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.ewb .site-footer p {
+    margin: 4px 0;
+    font-size: 0.9rem;
+}
+.ewb .footer-title {
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+
+.site-footer p {
+    margin: 4px 0;
+    font-size: 0.9rem;
+}
+.footer-title {
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+485914e8db91cdabc5a6f1537a2a815f4b8764e3
