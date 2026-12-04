@@ -94,9 +94,18 @@ select{
 }	
 
 /*Used to style the footer of each and every page*/
-.footer{
-	margin: 2px;
-	text-align: center;
-	color: #F3F6F4;
+.site-footer{
 	background-color: #c5192d;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+.site-footer p {
+    margin: 4px 0;
+    font-size: 0.9rem;
+}
+.footer-title {
+    font-weight: 700;
+    font-size: 1rem;
 }
