@@ -12,7 +12,9 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<!--Bootstrap Link-->
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+		<!--Styles File Link-->
 		<link rel="stylesheet" href="Styles/styles.css">
+		<!--Scripts File Link-->
 		<script src="Scripts/external.js"></script>
 		
 	</head>	
@@ -21,7 +23,7 @@
 		<!--Header Section-->
 		<section>
 			<div class="row-nav">
-				<nav class="navbar bg-danger" data-bs-theme="dark">
+				<nav class="navbar">
 					<div class="container-fluid">
 						<!-- Links to the other group webpages -->
 						<ul class="navbar-nav flex-row flex-wrap gap-3">
@@ -91,13 +93,50 @@
 						</div>
 					</div>
 				</div>
-				<!--Quizz Sectioon-->
+				<!--Quizz Section-->
 				<section>
-					<h2>This is a Quizz based on subtopic 4.1 and 4.2</h2>
-					
+					<hr>
+					<h2>This is a Quizz based on subtopic <strong style="color: #c5192d">4.1</strong> and <strong style="color: #c5192d">4.2</strong></h2>
+					<hr>
+					<h4>Question 1: By which year does the Quality Education aims to achieve its mission?</h4>
+					<form>
+						<input type="number" min="1900" max="2099" step="1" value="2000" id="q1" name="question1">
+					</form>
+					<hr>
+					<h4>Question 2:</h4>
 					<form>
 						
 					</form>
+					<hr>
+					<h4>Question 3: Which groups, ethnicity, or sex does the Quality Education focus on?</h4>
+					<form>
+						<input type="radio" value="Only boys and girls" id="q3o1" name="question3">
+						<label for="q3o1">Only boys and girls</label><br>
+						<input type="radio" value="Only indigenous people" id="q3o2" name="question3">
+						<label for="q3o2">Only indigenous people</label><br>
+						<input type="radio" value="Only people with disabilities" id="q3o3" name="question3">
+						<label for="q3o3">Only people with disabilities</label><br>
+						<input type="radio" value="All of the groups cited above" id="q3o4" name="question3">
+						<label for="q3o4">All of the groups cited above</label><br>
+					</form>
+					<hr>
+					<h4>Question 4: How many Indicators are in total?</h4>
+					<form>
+						<select id="q4" name="Question4">
+							<option value="Choose one...">Choose one...</option>
+							<option value="5 Indicators">5 Indicators</option>
+							<option value="4 Indicators">4 Indicators</option>
+							<option value="8 Indicators">8 Indicators</option>
+							<option value="2 Indicators">2 Indicators</option>
+						</select>
+					</form>
+					<hr>
+					<h4>Question 5:</h4>
+					<form>
+						
+					</form>
+					<hr>
+					<button type="submit" class="submit-quizz">Submit Answer</button> <a href="skillsForTheFuture.html" class="next-quizz">Next Quizz</a>
 				</section>
 			</main>
 		</section>
@@ -105,7 +144,7 @@
 		<!--Footer Content Section-->
 		<section>
 			<div class="footer">
-				<footer class="bg-danger text-white text-center p-3">
+				<footer class="text-center p-3">
 					<p class="mb-0">
 						Education for Everyone | Diego Picinatto
 					</p>
